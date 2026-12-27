@@ -11,7 +11,7 @@ The instructor repository has folders for lectures 01–57. The material invento
 ## Reading the tracker
 
 - Caption language codes come from public watch-page metadata. `auto` means machine-generated. `Fetched` means a nonempty transcript payload was retrieved.
-- All rows have verified metadata and file inventory. Module 01 received a limited transcript and instructor-material feasibility check. Full lecture review and timestamp verification remain pending for all 57 lectures.
+- All rows have verified metadata and file inventory. Each row records the current evidence and coverage status. Lecture timestamps are published as chapter markers or checked transcript locations, as labeled in the topic notes.
 - Coverage refers to original learning content in this repository. `Pending` means no lecture coverage has been published.
 
 ## Repeatable source workflow
@@ -28,9 +28,9 @@ Use YouTube's **Show transcript** control to inspect published tracks and confir
 | 29 | Auto | 2,189 |
 | 57 | Auto | 2,305 |
 
-The remaining 50 Hindi payloads are untested. The yt-dlp 2025.10.14 subtitle-listing probe for lecture 1 returned “The page needs to be reloaded.”
+Follow-up retrieval also succeeded for the auto-generated Hindi tracks of lectures 6, 7 and 8, with 3,163, 2,118 and 2,262 segments respectively. The remaining 47 Hindi payloads are untested. The yt-dlp 2025.10.14 subtitle-listing probe for lecture 1 returned “The page needs to be reloaded.”
 
-Sampling the timed Hindi captions alongside Module 01 PDFs and available Java files showed that the explanation sequence and example intent can be recovered for original English notes. Automatic captions need manual checks of exact names, operators, numeric literals and any steps shown only on screen. This was a feasibility check. No instructional notes or verified timestamp ranges were produced.
+Sampling the timed Hindi captions alongside Module 01 PDFs and available Java files showed that the explanation sequence and example intent can be recovered for original English notes. Automatic captions need manual checks of exact names, operators, numeric literals and any steps shown only on screen. This describes the initial feasibility check. Subsequent review and notes are recorded by lecture below.
 
 ```sh
 mkdir -p .source-cache
@@ -90,9 +90,13 @@ The five pinned PDFs were rendered and assessed using page-level OCR. Published 
 
 | Lecture | Actual title and URL | Duration | Captions | Instructor materials | Source review | Coverage |
 | --- | --- | --- | --- | --- | --- | --- |
-| 6 | [Java Operators \| Arithmetic + Unary + Logical + Bitwise + Assignment Operators \| Java Full Course #6](https://www.youtube.com/watch?v=Tdq4fmDCJH8) | 2:08:10 | hi auto | [1 PDF, 4 Java files](https://github.com/adityatandon15/Java-Full-Course/tree/be56708ae3824505662e14a6dce13662b26db070/Lecture%2006) | Metadata verified | Pending |
-| 7 | [Java Conditional Statements \| If, If-Else, If-Else-If Ladder, Switch Explained \| Full Java Course #7](https://www.youtube.com/watch?v=cdNhXVb5j7o) | 1:21:29 | hi auto | [2 PDFs, 2 Java files](https://github.com/adityatandon15/Java-Full-Course/tree/be56708ae3824505662e14a6dce13662b26db070/Lecture%2007) | Metadata verified | Pending |
-| 8 | [Java Loops & Jump Statements \| for, while, do-while, break, continue Explained \| Java Full Course #8](https://www.youtube.com/watch?v=d6hNDJrj1bw) | 1:25:07 | hi auto | [2 PDFs, 2 Java files](https://github.com/adityatandon15/Java-Full-Course/tree/be56708ae3824505662e14a6dce13662b26db070/Lecture%2008) | Metadata verified | Pending |
+| 6 | [Java Operators \| Arithmetic + Unary + Logical + Bitwise + Assignment Operators \| Java Full Course #6](https://www.youtube.com/watch?v=Tdq4fmDCJH8) | 2:08:10 | hi auto · Fetched hi | [1 PDF, 4 Java files](https://github.com/adityatandon15/Java-Full-Course/tree/be56708ae3824505662e14a6dce13662b26db070/Lecture%2006) | Auto Hindi captions, pinned PDF and four Java files reviewed | Verified |
+| 7 | [Java Conditional Statements \| If, If-Else, If-Else-If Ladder, Switch Explained \| Full Java Course #7](https://www.youtube.com/watch?v=cdNhXVb5j7o) | 1:21:29 | hi auto · Fetched hi | [2 PDFs, 2 Java files](https://github.com/adityatandon15/Java-Full-Course/tree/be56708ae3824505662e14a6dce13662b26db070/Lecture%2007) | Auto Hindi captions, both PDFs and both Java files reviewed | Verified |
+| 8 | [Java Loops & Jump Statements \| for, while, do-while, break, continue Explained \| Java Full Course #8](https://www.youtube.com/watch?v=d6hNDJrj1bw) | 1:25:07 | hi auto · Fetched hi | [2 PDFs, 2 Java files](https://github.com/adityatandon15/Java-Full-Course/tree/be56708ae3824505662e14a6dce13662b26db070/Lecture%2008) | Auto Hindi captions, both PDFs and both Java files reviewed | Verified |
+
+#### Module 02 review checkpoint
+
+Lecture 6 captions, notes and all four pinned Java source files were reviewed. The pinned `Demo4.java` redeclares several locals in one scope. The repository’s executable example demonstrates the rules using original, compiling code. Lecture 7 captions, both PDFs and both Java files were reviewed. Local disassembly confirmed the dense and sparse bytecode examples. The nested source example illustrates outer fall-through after the inner switch completes. Lecture 8 continuous captions and pinned materials were reviewed. The notes reconcile progress, scope, early exit and bounded trial division with Java 21 behavior.
 
 ### Module 03
 

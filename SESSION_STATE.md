@@ -5,19 +5,19 @@
 | Item | State |
 | --- | --- |
 | Overall status | IN PROGRESS |
-| Last fully verified module | None |
-| Current module and lecture | Module 01, lectures 1–5 |
-| Current stage | Module 01 commit and hosted verification |
-| Completed topics | Lectures 1–5 verified locally. |
-| Remaining topics | Hosted validation for Module 01, then Modules 02–12 |
-| Source retrieval | Phase 0 retrieved timed Hindi tracks for 1–5, 29 and 57 |
-| Source review | Rendered and OCR-reviewed the five pinned PDFs. Checked caption samples and published chapter positions for 1–5. Read all timed Hindi captions and checked pinned PDFs for lectures 1–5, plus the examples for lectures 3–5. |
-| Generated files | Five topic drafts, four tested Java example directories and three review resources. Revised all five drafts against available source evidence. |
+| Last fully verified module | 01, lectures 1–5 |
+| Current module and lecture | Module 02, lectures 6–8 |
+| Current stage | Commit and hosted validation |
+| Completed topics | Module 01 and lectures 6–8, 8/57 lectures verified locally |
+| Remaining topics | Complete Module 02 hosted validation, then Modules 03–12 |
+| Source retrieval | Hindi tracks for 6–8 fetched and checked for ordering. Module 01 review complete. |
+| Source review | Lectures 6–8 complete. Read timed Hindi captions and inspected pinned PDFs and Java examples. |
+| Generated files | Module 01 published. Module 02 has reviewed operators and conditionals notes and a draft for loops, with corresponding Java example suites. |
 | Pending corrections | None identified for Module 01. |
-| Pending verification | Confirm hosted checks on the published Module 01 commit. |
-| Limitations | Available original examples were reproduced independently. On-screen editor details were checked from captions and pinned files where available. |
-| Last successfully verified commit | Recovery foundation at `2a19e4edde6b76c8f0fa1c507d33b325fe6dc1a0` |
-| Last known GitHub Actions | [Recovery foundation passed](https://github.com/manglam516/Java-Deep-Dive/actions/runs/52062836959) |
-| Next action | Run final local checks, commit and push Module 01, then verify GitHub Actions for that exact commit. Start lecture 6 when hosted checks pass. |
-| Remaining modules | 01–12 |
+| Pending verification | Module 02 staged security review, commit, push and exact-commit hosted checks. |
+| Limitations | The remaining caption payloads must be fetched and reviewed by lecture. |
+| Last successfully verified commit | `6e3f228cb7e41b4aab795efb5c4746e08a381c66` |
+| Last known GitHub Actions | [Module 01 passed all jobs](https://github.com/manglam516/Java-Deep-Dive/actions/runs/52082707709) |
+| Next action | Finish local checks, publish Module 02 and verify all hosted jobs. Then begin Module 03 at lecture 9. |
+| Remaining modules | 02–12 |
 | Final consolidation | NOT STARTED |

@@ -38,7 +38,7 @@ See the [learning roadmap](LEARNING_ROADMAP.md) for study order and review goals
 
 ## Completion status
 
-Phase 0 establishes the repository, lecture inventory and documentation workflow. Module 01 notes are available. Independently verified learning coverage is **5 of 57 lectures**. See [progress and verification](PROGRESS.md).
+Phase 0 establishes the repository, lecture inventory and documentation workflow. Module 01 notes are published, and Module 02 is in progress. Independently verified learning coverage is **8 of 57 lectures**. See [progress and verification](PROGRESS.md).
 
 ## Repository navigation
 
