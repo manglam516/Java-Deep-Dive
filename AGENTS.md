@@ -9,3 +9,5 @@ Read [the documentation standards](DOCUMENTATION_STANDARDS.md), [source tracker]
 - Write original prose, diagrams, exercises and runnable code. Keep transcripts and upstream copies in the ignored `.source-cache/` directory. Link to upstream materials and respect their licenses.
 - Maintain relative navigation among modules, topics and revision resources. Update source review and learning coverage separately after validation.
 - Use the checks in [Contributing](CONTRIBUTING.md). Report skipped or blocked checks explicitly.
+
+For course execution and recovery, follow [the autonomous workflow](AUTONOMOUS_EXECUTION.md) and reconcile [the session checkpoint](SESSION_STATE.md) with Git before resuming.
