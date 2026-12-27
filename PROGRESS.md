@@ -8,7 +8,7 @@
 - [x] Verify playlist metadata, public player status and caption listings for 57 lectures.
 - [x] Inventory pinned instructor materials for 57 lectures and reproduce timed Hindi transcript retrieval for lectures 1–5, 29 and 57.
 - [x] Configure and locally validate Java 21 checks, documentation checks and secret scanning, including failure fixtures.
-- [ ] Observe GitHub Actions execution once the repository is published.
+- [x] Verify that all three jobs pass in the [initial GitHub Actions run](https://github.com/manglam516/Java-Deep-Dive/actions/runs/52062068778). The Java job reports an explicit skip for example compilation and tests while the repository has no examples.
 
 ## Learning content
 
