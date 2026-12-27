@@ -1,0 +1,11 @@
+/.source-cache/
+.env
+.env.*
+*.class
+/out/
+/build/
+/target/
+/node_modules/
+.DS_Store
+.idea/
+.vscode/

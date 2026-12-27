@@ -1,0 +1,7 @@
+{
+  "ignores": [".source-cache/**", "node_modules/**", "out/**"],
+  "config": {
+    "MD013": false,
+    "MD060": false
+  }
+}
