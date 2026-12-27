@@ -38,11 +38,11 @@ See the [learning roadmap](LEARNING_ROADMAP.md) for study order and review goals
 
 ## Completion status
 
-Phase 0 establishes the repository, lecture inventory and documentation workflow. Learning content is at **0 of 57 lectures covered**. See [progress and verification](PROGRESS.md).
+Phase 0 establishes the repository, lecture inventory and documentation workflow. Module 01 notes are available. Independently verified learning coverage is **5 of 57 lectures**. See [progress and verification](PROGRESS.md).
 
 ## Repository navigation
 
-- [Modules](LEARNING_ROADMAP.md#module-index) follow the lecture sequence and will index topic notes as they are written.
+- [Modules](LEARNING_ROADMAP.md#module-index) follow the lecture sequence and index available topic notes.
 - [Cheatsheets](cheatsheets/README.md), [revision](revision/README.md) and [interview questions](interview-questions/README.md) are entry points for review by topic.
 - [Source tracker](SOURCE_TRACKER.md) records metadata, captions, instructor materials and review status.
 - [Standards](DOCUMENTATION_STANDARDS.md), [templates](templates/README.md) and [contributing](CONTRIBUTING.md) guide authoring and validation.

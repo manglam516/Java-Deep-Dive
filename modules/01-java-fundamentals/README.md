@@ -21,4 +21,16 @@ Basic programming and a local JDK 21.
 
 ## Topic index
 
-Topic pages are pending. See the [documentation standards](../../DOCUMENTATION_STANDARDS.md) for the expected structure.
+1. [Java ecosystem and portability](java-platform.md)
+2. [Compile and launch a Java program](compile-and-launch.md)
+3. [Variables, literals and primitive types](primitive-types.md)
+4. [Binary integers and floating-point representation](numeric-representation.md)
+5. [Primitive conversions and numeric promotion](numeric-conversions.md)
+
+These pages include short worked interview and practice questions. The [source tracker](../../SOURCE_TRACKER.md#module-01) records source review and coverage status.
+
+## Practice and revision
+
+- [Quick revision](../../revision/java-fundamentals.md)
+- [Interview questions](../../interview-questions/java-fundamentals.md)
+- [Primitive conversions cheatsheet](../../cheatsheets/java-fundamentals.md)

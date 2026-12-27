@@ -12,11 +12,11 @@
 
 ## Learning content
 
-**0/57 lectures covered (0%).** A module introduction, caption listing or verified video ID does not count toward coverage. All lectures are pending content review and note authoring. The [lecture inventory](SOURCE_TRACKER.md#lecture-inventory) records each lecture independently.
+**5/57 lectures verified.** A module introduction, caption listing or verified video ID does not count toward coverage. Lectures 1–5 source and content review are complete. Module 01 includes four tested example suites. Hosted validation is tracked in the session checkpoint. Modules 02–12 have module introductions. The [lecture inventory](SOURCE_TRACKER.md#lecture-inventory) records each lecture independently.
 
 | Module | Lecture coverage | Metadata verified | Learning status |
 | --- | --- | --- | --- |
-| [01. Java Fundamentals](modules/01-java-fundamentals/README.md) | 0/5 (1–5) | 5/5 | Pending |
+| [01. Java Fundamentals](modules/01-java-fundamentals/README.md) | 5/5 (1–5) | 5/5 | Verified locally |
 | [02. Operators and Control Flow](modules/02-operators-and-control-flow/README.md) | 0/3 (6–8) | 3/3 | Pending |
 | [03. Arrays and Functions](modules/03-arrays-and-functions/README.md) | 0/3 (9–11) | 3/3 | Pending |
 | [04. Object-Oriented Programming](modules/04-object-oriented-programming/README.md) | 0/7 (12–18) | 7/7 | Pending |
@@ -31,14 +31,13 @@
 
 ## Outstanding gaps
 
-- Review lecture content and actual timestamps before attributing explanations.
+- Review source content and timestamps for lectures 6–57 before attributing explanations.
 - Verify transcript payloads for the remaining 50 lectures as lectures are reviewed.
 - Inspect relevant instructor files for each topic as needed. Upstream redistribution permission remains unverified.
-- Java example compilation and automated execution have no repository examples to run yet.
 
 ## Continue a session
 
 1. Read [AGENTS.md](AGENTS.md), the [standards](DOCUMENTATION_STANDARDS.md) and the chosen module's README.
-2. Once learning-content work is authorized, start with lecture 1 or the specified lecture. Validate the watch page, captions and relevant instructor material.
+2. Reconcile [the session checkpoint](SESSION_STATE.md) with Git. Validate the current lecture’s watch page, captions and relevant instructor material.
 3. Use the templates and add navigation only for existing pages. Record review evidence in the tracker and run the local checks.
 4. Mark a lecture covered only after its mapped topics, original examples where applicable and evidence have been reviewed. Keep partial coverage and evidence gaps visible.
